@@ -5,11 +5,16 @@
 */
 
 function add(x, y) {
-    return x + y;
+  return x + y;
 }
 
 function subtract(x, y) {
-    return x - y;
+  return x - y;
 }
 
+function calculate(x, y, callback) {
+  return callback(x, y);
+}
 
+console.log(calculate(1, 2, add));
+console.log(calculate(1, 2, subtract));

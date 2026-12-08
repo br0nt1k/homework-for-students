@@ -5,11 +5,24 @@
     та призначити його тип об'єкту person.
 */
 
-const person = {
-    name: "Alex",
-    age: 25,
-    address: {
-        city: "Київ",
-        street: "Хрещатик"
-    }
+export interface Person {
+  name: string;
+  age: number;
+  address: Address;
+}
+
+export interface Address {
+  city: string;
+  street: string;
+}
+
+const person: Person = {
+  name: "Alex",
+  age: 25,
+  address: {
+    city: "Київ",
+    street: "Хрещатик",
+  },
 };
+
+console.log(person);
